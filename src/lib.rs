@@ -12,9 +12,9 @@ pub fn read_input(day: u8) -> String {
     })
 }
 
-/// Runs one part, then prints its answer and how long it took.
-pub fn run<T: Display>(part: u8, solve: impl FnOnce() -> T) {
+/// Runs `solve`, then prints the label, how long it took, and the answer.
+pub fn run<T: Display>(label: &str, solve: impl FnOnce() -> T) {
     let start = Instant::now();
     let answer = solve();
-    println!("Part {part}: {answer}  ({:.2?})", start.elapsed());
+    println!("{label} ({:.2?}): {answer}", start.elapsed());
 }
