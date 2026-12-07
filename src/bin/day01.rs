@@ -10,7 +10,7 @@ fn parse(input: &str) -> Vec<u64> {
 
 fn day1(input: &str) -> (u64, u64) {
     let nums = parse(input);
-    let mut count : HashMap<u64, u64> = HashMap::new();
+    let mut count: HashMap<u64, u64> = HashMap::new();
 
     for num in nums {
         *count.entry(num).or_insert(0) += 1;
