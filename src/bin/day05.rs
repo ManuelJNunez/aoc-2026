@@ -40,7 +40,7 @@ impl FromStr for Button {
         let num = |t: &str| {
             t.trim()
                 .parse::<u64>()
-                .map_err(|e| ParseError(e.to_string()))
+                .map_err(|_| ParseError(s.to_string()))
         };
 
         match inner {
